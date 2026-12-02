@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: MinBotBar
+## Notes: A pet-bar-style row of group orders for your bots above the right end of the action bar. Local, unofficial: not part of the ForeverBots addon.
+## Author: Zapgun
+## Version: 1.0.0
+## SavedVariables: MinBotBarDB
+
+MinBotBar.lua
