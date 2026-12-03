@@ -58,3 +58,7 @@ The current bar has ten buttons, left to right:
 ## Notes
 
 MinBotBar is written for the WoW Forever Classic client (`Interface: 16001`) and the PlayerbotV2 group-order words used by that server. It does not need the official ForeverBots addon, but works alongside it.
+
+## License
+
+MinBotBar is copyright (C) 2026 Zapgun and licensed under version 3.0 of the GNU Affero General Public License (`AGPL-3.0-only`). See [LICENSE](LICENSE).

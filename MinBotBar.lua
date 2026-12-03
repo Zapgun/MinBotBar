@@ -1,3 +1,6 @@
+-- SPDX-License-Identifier: AGPL-3.0-only
+-- Copyright (C) 2026 Zapgun
+
 --[[
 MinBotBar: the bot minibar, a row of small order buttons above the right end of the action bar, opposite the
 pet bar on the left. The first three slots are the pet bar's own orders (Attack, Follow, Stay - they are bot orders
